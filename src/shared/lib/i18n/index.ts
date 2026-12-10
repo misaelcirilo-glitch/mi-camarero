@@ -3,11 +3,12 @@ import { createContext, useContext, useState, useCallback, useEffect } from 'rea
 import { es } from './translations/es';
 import { en } from './translations/en';
 import { pt } from './translations/pt';
+import { fr } from './translations/fr';
 import type { Locale, CurrencyConfig } from './types';
 import { getCurrencyConfig } from './types';
 import type { Translations } from './translations/es';
 
-const translations: Record<Locale, Translations> = { es, en, pt };
+const translations: Record<Locale, Translations> = { es, en, pt, fr };
 
 interface I18nContextValue {
     locale: Locale;
@@ -42,7 +43,7 @@ export function useI18nProvider(baseCurrency?: string) {
         return `${Number(price).toFixed(2)} ${currencyConfig.code}`;
     }, [currencyConfig]);
 
-    const dateLocales: Record<Locale, string> = { es: 'es-ES', en: 'en-US', pt: 'pt-BR' };
+    const dateLocales: Record<Locale, string> = { es: 'es-ES', en: 'en-US', pt: 'pt-BR', fr: 'fr-FR' };
 
     const formatDate = useCallback((date: string, opts?: Intl.DateTimeFormatOptions) => {
         const defaultOpts: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'long' };

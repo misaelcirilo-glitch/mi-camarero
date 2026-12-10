@@ -1,4 +1,4 @@
-export type Locale = 'es' | 'en' | 'pt';
+export type Locale = 'es' | 'en' | 'pt' | 'fr';
 
 export interface CurrencyConfig {
     code: string;
@@ -29,10 +29,12 @@ export const LOCALE_LABELS: Record<Locale, string> = {
     es: 'Español',
     en: 'English',
     pt: 'Português',
+    fr: 'Français',
 };
 
 export const LOCALE_FLAGS: Record<Locale, string> = {
     es: '🇪🇸',
     en: '🇺🇸',
     pt: '🇧🇷',
+    fr: '🇫🇷',
 };
